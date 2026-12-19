@@ -103,7 +103,7 @@ export const TRANSLATIONS = {
             'day1-dinner': {
               name: 'Followed by Dinner',
               time: '7:30 PM onwards',
-              note: 'Grand wedding reception banquet',
+              note: 'Grand wedding feast banquet',
             },
           },
         },
