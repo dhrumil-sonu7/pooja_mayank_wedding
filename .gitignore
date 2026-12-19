@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+collected-blessings/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.agent/
+.claude/
+.copilot/
+.gemini/
+.opencode/
+.mcp.json
+opencode.jsonc

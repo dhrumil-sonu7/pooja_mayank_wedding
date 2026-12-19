@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --maroon-deep: #32060f;
+    --maroon-royal: #5c1020;
+    --maroon-crimson: #7a162a;
+    --ivory-parchment: #faf2e2;
+    --ivory-soft: #fffdf8;
+    --sand-warm: #eedec2;
+    --gold-antique: #c89b3c;
+    --gold-burnished: #9e7322;
+    --gold-shimmer: #f4d88a;
+    --ink-primary: #2b1116;
+    --ink-muted: #694348;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    background-color: #f8ecd7;
+    color: var(--ink-primary);
+    overflow-x: clip;
+  }
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-serif-royal {
+  font-family: 'Cormorant Garamond', 'Noto Sans Gujarati', 'Noto Sans Devanagari', Georgia, serif;
+}
+
+.font-sans-clean {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', 'Noto Sans Devanagari', system-ui, sans-serif;
+}
+
+/* Rich Royal Indian Palace Damask + Jaali + Warm Radial Glows */
+.bg-royal-palace {
+  background-color: #f8ebd4;
+  background-image:
+    radial-gradient(ellipse 85% 45% at 50% 0%, rgba(122, 22, 42, 0.16) 0%, transparent 65%),
+    radial-gradient(circle at 12% 24%, rgba(212, 168, 72, 0.22) 0%, transparent 42%),
+    radial-gradient(circle at 88% 55%, rgba(140, 28, 50, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 18% 82%, rgba(232, 135, 30, 0.16) 0%, transparent 44%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23B8862D' stroke-opacity='0.15' stroke-width='0.9'%3E%3Cpath d='M48 6 C56 18, 64 26, 64 36 C64 46, 56 54, 48 54 C40 54, 32 46, 32 36 C32 26, 40 18, 48 6 Z'/%3E%3Cpath d='M48 90 C56 78, 64 70, 64 60 C64 50, 56 42, 48 42 C40 42, 32 50, 32 60 C32 70, 40 78, 48 90 Z'/%3E%3Cpath d='M6 48 C18 40, 26 32, 36 32 C46 32, 54 40, 54 48 C54 56, 46 64, 36 64 C26 64, 18 56, 6 48 Z'/%3E%3Cpath d='M90 48 C78 40, 70 32, 60 32 C50 32, 42 40, 42 48 C42 56, 50 64, 60 64 C70 64, 78 56, 90 48 Z'/%3E%3Ccircle cx='48' cy='48' r='5' fill='%23C89B3C' fill-opacity='0.12'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 96px 96px;
+}
+
+/* Decent, refined fine-silk traditional Indian motif inside every wedding card */
+.bg-card-silk {
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(200, 155, 60, 0.08) 0%, transparent 58%),
+    radial-gradient(circle at 50% 100%, rgba(122, 22, 42, 0.05) 0%, transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23C89B3C' stroke-opacity='0.075' stroke-width='0.75'%3E%3Cpath d='M32 4 L36 16 L48 20 L36 24 L32 36 L28 24 L16 20 L28 16 Z'/%3E%3Ccircle cx='32' cy='50' r='4'/%3E%3Ccircle cx='8' cy='8' r='2'/%3E%3Ccircle cx='56' cy='8' r='2'/%3E%3Ccircle cx='8' cy='56' r='2'/%3E%3Ccircle cx='56' cy='56' r='2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 100% 100%, 64px 64px;
+}
+
+/* Royal maroon velvet curtain vertical pleat texture */
+.curtain-velvet-left {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(22, 2, 7, 0.62) 0px,
+      rgba(92, 16, 32, 0.14) 22px,
+      rgba(150, 30, 54, 0.28) 44px,
+      rgba(32, 4, 10, 0.56) 68px
+    ),
+    linear-gradient(135deg, #2d050d 0%, #641124 48%, #380711 100%);
+  box-shadow: inset -20px 0 40px rgba(0, 0, 0, 0.58), 12px 0 36px rgba(0, 0, 0, 0.5);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.curtain-velvet-right {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(32, 4, 10, 0.56) 0px,
+      rgba(150, 30, 54, 0.28) 24px,
+      rgba(92, 16, 32, 0.14) 46px,
+      rgba(22, 2, 7, 0.62) 68px
+    ),
+    linear-gradient(225deg, #2d050d 0%, #641124 48%, #380711 100%);
+  box-shadow: inset 20px 0 40px rgba(0, 0, 0, 0.58), -12px 0 36px rgba(0, 0, 0, 0.5);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+@keyframes goldShimmerFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(115deg, #741628 0%, #9e7322 25%, #d9ad4c 48%, #741628 72%, #b08126 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmerFlow 7s ease-in-out infinite;
+}
+
+.gold-foil-text-light {
+  background: linear-gradient(115deg, #d4a644 0%, #fff0ba 35%, #e5b95c 60%, #fff4cf 80%, #c89b3c 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmerFlow 6s ease-in-out infinite;
+}
+
+.royal-card-shadow {
+  box-shadow:
+    0 28px 70px -20px rgba(58, 8, 18, 0.24),
+    0 6px 22px rgba(200, 155, 60, 0.2),
+    inset 0 0 0 1px rgba(200, 155, 60, 0.38);
+}
+
+.perspective-stage {
+  perspective: 1400px;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(var(--drift, 40px), 112vh, 0) rotate(var(--spin, 320deg));
+  }
+}
+
+@keyframes petal-sway {
+  0% {
+    transform: translate3d(calc(var(--sway, 20px) * -1), 0, 0) rotate(-14deg);
+  }
+  100% {
+    transform: translate3d(var(--sway, 20px), 0, 0) rotate(14deg);
+  }
+}
+
+@keyframes sparkleFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.75);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) scale(1.25);
+    opacity: 0.85;
+  }
+}
+
+@keyframes toranSway {
+  0%,
+  100% {
+    transform: rotate(-1.3deg);
+  }
+  50% {
+    transform: rotate(1.3deg);
+  }
+}
+
+@keyframes blessingShower {
+  0% {
+    transform: translate3d(var(--bx, 0px), -4px, 0) scale(0.4) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(calc(var(--bx, 0px) * 1.4), 38px, 0) scale(1) rotate(120deg);
+    opacity: 0;
+  }
+}
+
+.petal-fall-item,
+.petal-sway-item {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.gold-sparkle {
+  animation: sparkleFloat var(--dur, 4.5s) ease-in-out var(--delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.toran-sway {
+  transform-origin: top center;
+  animation: toranSway 5.5s ease-in-out infinite;
+}
+
+.blessing-mote {
+  animation: blessingShower var(--dur, 2.4s) ease-out var(--delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .petal-fall-item,
+  .petal-sway-item,
+  .gold-sparkle,
+  .toran-sway,
+  .blessing-mote,
+  .gold-shimmer-text,
+  .gold-foil-text-light {
+    animation: none !important;
+  }
+  .petal-fall-item {
+    display: none;
+  }
+}

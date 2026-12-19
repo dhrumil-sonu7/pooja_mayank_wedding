@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="goldGradGanesha" x1="18" y1="10" x2="102" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8C97A" />
+      <stop offset="50%" stop-color="#C89B3C" />
+      <stop offset="100%" stop-color="#8C6219" />
+    </linearGradient>
+  </defs>
+  <!-- Sacred Aureole -->
+  <circle cx="60" cy="58" r="48" stroke="url(#goldGradGanesha)" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.55" />
+  <!-- Mukut (Crown) -->
+  <path d="M46 31 L50 18 L55 24 L60 12 L65 24 L70 18 L74 31 Z" fill="url(#goldGradGanesha)" />
+  <circle cx="60" cy="10" r="2.2" fill="#8C6219" />
+  <!-- Ears -->
+  <path d="M41 37 C27 33, 21 48, 28 59 C33 65, 41 62, 43 56" fill="url(#goldGradGanesha)" opacity="0.9" />
+  <path d="M79 37 C93 33, 99 48, 92 59 C87 65, 79 62, 77 56" fill="url(#goldGradGanesha)" opacity="0.9" />
+  <!-- Head & Tilak -->
+  <ellipse cx="60" cy="46" rx="18" ry="16" fill="url(#goldGradGanesha)" />
+  <path d="M58 35 C58 33, 62 33, 62 35 C62 39, 60 41, 60 41 C60 41, 58 39, 58 35 Z" fill="#6B1222" />
+  <!-- Curved Trunk (Vakratunda) -->
+  <path d="M56 50 C54 62, 47 68, 42 66 C39 65, 39 60, 43 60 C45 60, 46 62, 48 61 C52 59, 60 55, 64 49" stroke="#6B1222" stroke-width="2.4" stroke-linecap="round" fill="none" />
+  <!-- Torso & Arms -->
+  <path d="M44 63 C38 72, 40 89, 60 91 C80 89, 82 72, 76 63 C71 66, 49 66, 44 63 Z" fill="url(#goldGradGanesha)" />
+  <path d="M44 66 C34 70, 32 78, 37 82 C40 84, 44 81, 45 78" stroke="url(#goldGradGanesha)" stroke-width="5" stroke-linecap="round" />
+  <path d="M76 66 C86 70, 88 78, 83 82 C80 84, 76 81, 75 78" stroke="url(#goldGradGanesha)" stroke-width="5" stroke-linecap="round" />
+  <!-- Lotus Pedestal -->
+  <path d="M28 97 Q44 89 60 96 Q76 89 92 97 Q76 105 60 103 Q44 105 28 97 Z" fill="#6B1222" opacity="0.88" />
+  <path d="M35 103 H85" stroke="url(#goldGradGanesha)" stroke-width="2.2" stroke-linecap="round" />
+</svg>
