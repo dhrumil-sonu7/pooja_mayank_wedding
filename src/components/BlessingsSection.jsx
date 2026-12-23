@@ -55,7 +55,7 @@ export default function BlessingsSection({ guest, onBeforeMediaRecord, onAfterMe
   const cardOpacity = useTransform(smoothProgress, [0, 0.12, 0.88, 1], [0.25, 1, 1, 0.7]);
 
   const [mode, setMode] = useState('video'); // 'audio' | 'video' | 'text'
-  const [senderName, setSenderName] = useState(guest?.names || '');
+  const [senderName, setSenderName] = useState('');
   const [message, setMessage] = useState('');
 
   // Recording state
@@ -285,7 +285,7 @@ export default function BlessingsSection({ guest, onBeforeMediaRecord, onAfterMe
     e.preventDefault();
     setError('');
 
-    const cleanName = senderName.trim() || guest?.names || 'Guest';
+    const cleanName = senderName.trim() || 'Guest';
     if (mode === 'text' && !message.trim()) {
       setError(tb.errors.emptyText);
       return;

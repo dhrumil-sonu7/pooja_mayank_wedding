@@ -179,10 +179,14 @@ export default function HeroSection({ guest, onReplayWelcome }) {
         >
           <div className="inline-flex items-center gap-2 rounded-full border border-[#C89B3C]/70 bg-[#FFFDF8]/95 px-4 py-1.5 text-sm font-medium text-[#4A0D18] shadow-sm">
             <Sparkles className="w-4 h-4 text-[#C89B3C]" aria-hidden="true" />
-            <span>
-              {t.hero.warmestWelcome}{' '}
-              <strong className="font-semibold text-[#3D0813]">{guest.names}</strong>
-            </span>
+            {guest.isGeneral ? (
+              <strong className="font-semibold text-[#3D0813]">{t.hero.warmestWelcomeGeneral}</strong>
+            ) : (
+              <span>
+                {t.hero.warmestWelcome}{' '}
+                <strong className="font-semibold text-[#3D0813]">{guest.names}</strong>
+              </span>
+            )}
           </div>
 
           <button

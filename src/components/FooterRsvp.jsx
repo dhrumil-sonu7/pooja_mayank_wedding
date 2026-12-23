@@ -19,7 +19,7 @@ export default function FooterRsvp({ guest }) {
   const y = useTransform(smoothProgress, [0, 1], [48, 0]);
   const opacity = useTransform(smoothProgress, [0, 0.3, 1], [0.35, 0.94, 1]);
 
-  const prefilledMessage = tr.whatsappMessage(guest.names);
+  const prefilledMessage = tr.whatsappMessage(guest.isGeneral ? '' : guest.names);
   const whatsappUrl = `https://wa.me/917043611905?text=${encodeURIComponent(prefilledMessage)}`;
 
   const scrollToTop = () => {

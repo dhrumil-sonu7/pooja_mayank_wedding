@@ -34,6 +34,7 @@ export const TRANSLATIONS = {
     },
     hero: {
       warmestWelcome: 'Warmest Welcome,',
+      warmestWelcomeGeneral: 'Warmest Welcome to You!',
       replayWelcome: 'Replay Welcome',
       crestTitle: '✦  Shubh Vivah Invitation  ✦',
       hosts: 'Mrs. Swati Somani & Mr. Purshottam Somani',
@@ -181,7 +182,9 @@ export const TRANSLATIONS = {
       dateCityFooter: '15th February 2027 · Vadodara',
       backToTop: 'Back to Top',
       whatsappMessage: (guestNames) =>
-        `Namaste Dhrumil! Warmest congratulations on Pooja & Mayank's Shubh Vivah. Confirming RSVP from ${guestNames} — we look forward to blessing the couple and celebrating together!`,
+        guestNames
+          ? `Namaste Dhrumil! Warmest congratulations on Pooja & Mayank's Shubh Vivah. Confirming RSVP from ${guestNames} — we look forward to blessing the couple and celebrating together!`
+          : `Namaste Dhrumil! Warmest congratulations on Pooja & Mayank's Shubh Vivah. Confirming RSVP — looking forward to blessing the couple and celebrating together!`,
     },
     crafted: {
       prefix: 'Crafted By',
@@ -212,7 +215,10 @@ export const TRANSLATIONS = {
       subtitlePrefix: 'શુભ વિવાહ ઉત્સવમાં આપનું હાર્દિક સ્વાગત છે —',
       coupleShort: 'પૂજા અને મયંક',
       enterBtn: 'ઉત્સવમાં પ્રવેશ કરો',
-      greetingFor: (guest) => `નમસ્તે ${guest.names}, આપનું સ્નેહભર્યું આમંત્રણ છે!`,
+      greetingFor: (guest) =>
+        guest.isGeneral
+          ? 'આપનું હાર્દિક સ્વાગત છે, આપને સ્નેહભર્યું આમંત્રણ છે!'
+          : `નમસ્તે ${guest.names}, આપનું સ્નેહભર્યું આમંત્રણ છે!`,
     },
     header: {
       ganesha: '|| શ્રી ગણેશાય નમઃ ||',
@@ -220,6 +226,7 @@ export const TRANSLATIONS = {
     },
     hero: {
       warmestWelcome: 'હાર્દિક સ્વાગત,',
+      warmestWelcomeGeneral: 'આપનું હાર્દિક સ્વાગત છે!',
       replayWelcome: 'સ્વાગત ફરી જુઓ',
       crestTitle: '✦  શુભ વિવાહ નિમંત્રણ  ✦',
       hosts: 'શ્રીમતી સ્વાતિબેન સોમાની અને શ્રી પુરુષોત્તમભાઈ સોમાની',
@@ -368,7 +375,9 @@ export const TRANSLATIONS = {
       dateCityFooter: '૧૫ ફેબ્રુઆરી ૨૦૨૭ · વડોદરા',
       backToTop: 'ઉપર જાઓ',
       whatsappMessage: (guestNames) =>
-        `નમસ્તે ધ્રુમિલ! પૂજા અને મયંકના શુભ વિવાહની હાર્દિક શુભેચ્છાઓ. ${guestNames} તરફથી RSVP કન્ફર્મ કરીએ છીએ — ઉત્સવમાં સાથે જોડાવા અમે આતુર છીએ!`,
+        guestNames
+          ? `નમસ્તે ધ્રુમિલ! પૂજા અને મયંકના શુભ વિવાહની હાર્દિક શુભેચ્છાઓ. ${guestNames} તરફથી RSVP કન્ફર્મ કરીએ છીએ — ઉત્સવમાં સાથે જોડાવા અમે આતુર છીએ!`
+          : `નમસ્તે ધ્રુમિલ! પૂજા અને મયંકના શુભ વિવાહની હાર્દિક શુભેચ્છાઓ. RSVP કન્ફર્મ કરીએ છીએ — ઉત્સવમાં સાથે જોડાવા અમે આતુર છીએ!`,
     },
     crafted: {
       prefix: 'સર્જન ·',
@@ -399,7 +408,10 @@ export const TRANSLATIONS = {
       subtitlePrefix: 'शुभ विवाह उत्सव में आपका हार्दिक स्वागत है —',
       coupleShort: 'पूजा और मयंक',
       enterBtn: 'उत्सव में प्रवेश करें',
-      greetingFor: (guest) => `नमस्ते ${guest.names}, आपका स्नेहपूर्ण आमंत्रण है!`,
+      greetingFor: (guest) =>
+        guest.isGeneral
+          ? 'आपका हार्दिक स्वागत है, आपको सादर आमंत्रित किया जाता है!'
+          : `नमस्ते ${guest.names}, आपका स्नेहपूर्ण आमंत्रण है!`,
     },
     header: {
       ganesha: '|| श्री गणेशाय नमः ||',
@@ -407,6 +419,7 @@ export const TRANSLATIONS = {
     },
     hero: {
       warmestWelcome: 'हार्दिक स्वागत,',
+      warmestWelcomeGeneral: 'आपका हार्दिक स्वागत है!',
       replayWelcome: 'स्वागत फिर देखें',
       crestTitle: '✦  शुभ विवाह निमंत्रण  ✦',
       hosts: 'श्रीमती स्वाति सोमानी एवं श्री पुरुषोत्तम सोमानी',
@@ -555,7 +568,9 @@ export const TRANSLATIONS = {
       dateCityFooter: '15 फरवरी 2027 · वडोदरा',
       backToTop: 'ऊपर जाएँ',
       whatsappMessage: (guestNames) =>
-        `नमस्ते ध्रुमिल! पूजा और मयंक के शुभ विवाह की हार्दिक शुभकामनाएँ। ${guestNames} की ओर से RSVP कन्फर्म कर रहे हैं — उत्सव में शामिल होने के लिए हम उत्सुक हैं!`,
+        guestNames
+          ? `नमस्ते ध्रुमिल! पूजा और मयंक के शुभ विवाह की हार्दिक शुभकामनाएँ। ${guestNames} की ओर से RSVP कन्फर्म कर रहे हैं — उत्सव में शामिल होने के लिए हम उत्सुक हैं!`
+          : `नमस्ते ध्रुमिल! पूजा और मयंक के शुभ विवाह की हार्दिक शुभकामनाएँ। RSVP कन्फर्म कर रहे हैं — उत्सव में शामिल होने के लिए हम उत्सुक हैं!`,
     },
     crafted: {
       prefix: 'सृजन ·',

@@ -1,18 +1,148 @@
 {
+  "rushang": {
+    "names": "Rushang",
+    "greeting": "Warmest greetings, Rushang! You are cordially invited."
+  },
+  "vidhi": {
+    "names": "Vidhi",
+    "greeting": "Warmest greetings, Vidhi! You are cordially invited."
+  },
+  "sunil": {
+    "names": "Sunilbhai and Family",
+    "greeting": "Warmest greetings, Sunilbhai and Family! You are cordially invited."
+  },
+  "sapna": {
+    "names": "Sapna and Family",
+    "greeting": "Warmest greetings, Sapna and Family! You are cordially invited."
+  },
+  "archana": {
+    "names": "Archana and Family",
+    "greeting": "Warmest greetings, Archana and Family! You are cordially invited."
+  },
+  "munni": {
+    "names": "Munni and Family",
+    "greeting": "Warmest greetings, Munni and Family! You are cordially invited."
+  },
+  "jigi": {
+    "names": "Jigi and Family",
+    "greeting": "Warmest greetings, Jigi and Family! You are cordially invited."
+  },
+  "leena": {
+    "names": "Leena and Family",
+    "greeting": "Warmest greetings, Leena and Family! You are cordially invited."
+  },
+  "vidisha": {
+    "names": "Vidisha and Family",
+    "greeting": "Warmest greetings, Vidisha and Family! You are cordially invited."
+  },
+  "hanumanji": {
+    "names": "Hanumanji and Family",
+    "greeting": "Warmest greetings, Hanumanji and Family! You are cordially invited."
+  },
+  "niraj": {
+    "names": "Niraj and Family",
+    "greeting": "Warmest greetings, Niraj and Family! You are cordially invited."
+  },
+  "manak": {
+    "names": "Manak and Family",
+    "greeting": "Warmest greetings, Manak and Family! You are cordially invited."
+  },
+  "jasvir": {
+    "names": "Jasvir and Family",
+    "greeting": "Warmest greetings, Jasvir and Family! You are cordially invited."
+  },
+  "jitesh": {
+    "names": "Jitesh and Family",
+    "greeting": "Warmest greetings, Jitesh and Family! You are cordially invited."
+  },
+  "paras": {
+    "names": "Paras and Family",
+    "greeting": "Warmest greetings, Paras and Family! You are cordially invited."
+  },
+  "pravin": {
+    "names": "Pravinbhai & Family",
+    "greeting": "Warmest greetings, Pravinbhai & Family! You are cordially invited."
+  },
+  "ajay": {
+    "names": "Ajay Sheth & Family",
+    "greeting": "Warmest greetings, Ajay Sheth & Family! You are cordially invited."
+  },
+  "vaibhav": {
+    "names": "Vaibhav and Family",
+    "greeting": "Warmest greetings, Vaibhav and Family! You are cordially invited."
+  },
+  "ashok": {
+    "names": "Ashok Mama and Family",
+    "greeting": "Warmest greetings, Ashok Mama and Family! You are cordially invited."
+  },
+  "dushyant": {
+    "names": "Dushyantbhai and Family",
+    "greeting": "Warmest greetings, Dushyantbhai and Family! You are cordially invited."
+  },
+  "chirag": {
+    "names": "Chirag and Family",
+    "greeting": "Warmest greetings, Chirag and Family! You are cordially invited."
+  },
+  "bhadresh": {
+    "names": "Bhadreshbhai and Family",
+    "greeting": "Warmest greetings, Bhadreshbhai and Family! You are cordially invited."
+  },
+  "rima": {
+    "names": "Rima and Family",
+    "greeting": "Warmest greetings, Rima and Family! You are cordially invited."
+  },
+  "ajayrathod": {
+    "names": "Ajaybhai and Family",
+    "greeting": "Warmest greetings, Ajaybhai and Family! You are cordially invited."
+  },
+  "usha": {
+    "names": "Ushaben and Family",
+    "greeting": "Warmest greetings, Ushaben and Family! You are cordially invited."
+  },
+  "jalpa": {
+    "names": "Jalpaben and Family",
+    "greeting": "Warmest greetings, Jalpaben and Family! You are cordially invited."
+  },
+  "keyuri": {
+    "names": "Keyuriben and Family",
+    "greeting": "Warmest greetings, Keyuriben and Family! You are cordially invited."
+  },
+  "girish": {
+    "names": "Girish and Family",
+    "greeting": "Warmest greetings, Girish and Family! You are cordially invited."
+  },
+  "vanita": {
+    "names": "Vanitabhabhi and Family",
+    "greeting": "Warmest greetings, Vanitabhabhi and Family! You are cordially invited."
+  },
+  "meghna": {
+    "names": "Dr. Meghna and Family",
+    "greeting": "Warmest greetings, Dr. Meghna and Family! You are cordially invited."
+  },
+  "sunita": {
+    "names": "Sunita and Family",
+    "greeting": "Warmest greetings, Sunita and Family! You are cordially invited."
+  },
+  "hetal": {
+    "names": "Hetal and Family",
+    "greeting": "Warmest greetings, Hetal and Family! You are cordially invited."
+  },
+  "bhupesh": {
+    "names": "Bhupeshbhai and Family",
+    "greeting": "Warmest greetings, Bhupeshbhai and Family! You are cordially invited."
+  },
+  "nazz": {
+    "names": "Nazz",
+    "greeting": "Warmest greetings, Nazz! You are cordially invited."
+  },
   "dhrumil": {
-    "names": "Dhrumil",
-    "greeting": "Hi Dhrumil, you are cordially invited!"
+    "names": "You",
+    "greeting": "Warmest welcome to you!",
+    "isGeneral": true
   },
-  "unnati": {
-    "names": "Unnati & [Husband's Name]",
-    "greeting": "Hi Unnati & [Husband's Name], you are cordially invited!"
-  },
-  "somani": {
-    "names": "Somani Family",
-    "greeting": "Warmest greetings Somani Family, you are cordially invited!"
-  },
-  "chokshi": {
-    "names": "Chokshi Family",
-    "greeting": "Warmest greetings Chokshi Family, you are cordially invited!"
+  "pooja": {
+    "names": "You",
+    "greeting": "Warmest welcome to you!",
+    "isGeneral": true
   }
 }
