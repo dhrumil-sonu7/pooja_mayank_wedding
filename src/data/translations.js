@@ -30,7 +30,7 @@ export const TRANSLATIONS = {
     },
     header: {
       ganesha: '|| Shree Ganeshay Namah ||',
-      shreenathji: '||Shreenathji Prasannostu ||',
+      shreenathji: '|| Shreenathji Prasannostu ||',
     },
     hero: {
       warmestWelcome: 'Warmest Welcome,',
